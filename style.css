@@ -1,0 +1,139 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", "Segoe UI", sans-serif;
+    background: radial-gradient(circle at top, #1a1a1a, #050505);
+    color: #f2f2f2;
+    overflow-x: hidden;
+}
+
+/* HEADER */
+header {
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 100;
+    padding: 20px 70px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background: rgba(10,10,10,0.6);
+    backdrop-filter: blur(14px);
+    border-bottom: 1px solid rgba(212,175,55,0.25);
+}
+
+.logo {
+    font-size: 2.8rem;
+    font-weight: 800;
+    background: linear-gradient(90deg,#f5e7a1,#d4af37,#b58e2a);
+    -webkit-background-clip: text;
+    color: transparent;
+}
+
+.icon-cart img {
+    width: 45px;
+    filter: invert(1);
+}
+
+/* HERO */
+.hero {
+    padding-top: 140px;
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.hero h1 {
+    font-size: 3.2rem;
+    font-weight: 700;
+}
+
+.hero p {
+    margin-top: 10px;
+    font-size: 1.1rem;
+    color: #cfcfcf;
+}
+
+/* SLIDER */
+.slider-area {
+    display: flex;
+    justify-content: center;
+}
+
+.swiper {
+    width: 100%;
+    padding: 80px 0 120px;
+}
+
+.swiper-slide {
+    position: relative;
+    display: flex;
+    justify-content: center;
+}
+
+/* IMAGE */
+.swiper-slide img {
+    width: 270px;
+    height: 360px;
+    border-radius: 26px;
+    object-fit: cover;
+    box-shadow: 0 25px 60px rgba(0,0,0,0.85);
+    transition: all .45s cubic-bezier(.4,0,.2,1);
+}
+
+/* SIDE SLIDE */
+.swiper-slide-prev img,
+.swiper-slide-next img {
+    transform: scale(0.9);
+    filter: blur(1px) brightness(0.85);
+    opacity: 0.75;
+}
+
+/* ACTIVE */
+.swiper-slide-active img {
+    transform: translateY(-14px) scale(1.03);
+    box-shadow:
+        0 40px 90px rgba(0,0,0,0.95),
+        0 0 35px rgba(212,175,55,0.45),
+        0 0 0 2px rgba(212,175,55,0.6);
+}
+
+/* CUPCAKE NAME */
+.cake-name {
+    position: absolute;
+    bottom: -55px;
+    width: 100%;
+    text-align: center;
+    font-size: 1.05rem;
+    font-weight: 600;
+    letter-spacing: 0.6px;
+    color: #f1d27a;
+    opacity: 0;
+    transform: translateY(10px);
+    transition: all .35s ease;
+}
+
+/* SHOW ONLY ACTIVE */
+.swiper-slide-active .cake-name {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* PAGINATION */
+.swiper-pagination-bullet {
+    background: rgba(212,175,55,0.35);
+    opacity: 1;
+}
+
+.swiper-pagination-bullet-active {
+    background: #d4af37;
+}
+
+/* REMOVE SHADOW */
+.swiper-slide-shadow-left,
+.swiper-slide-shadow-right {
+    display: none;
+}
